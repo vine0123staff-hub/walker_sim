@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 实验日志：跑出来的内容不入库
+logs/*.jsonl
+
+# 编辑器
+.vscode/
+.idea/
