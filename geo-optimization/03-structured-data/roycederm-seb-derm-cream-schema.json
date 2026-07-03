@@ -1,0 +1,160 @@
+{
+  "_comment": "Roycederm Seborrheic Dermatitis & Psoriasis Cream — 三段 JSON-LD。部署时去掉 _comment 字段,每段各放一个 <script type='application/ld+json'> 标签。VERIFY- 前缀的值必须替换为真实数据。",
+
+  "product_page_schema": {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": "https://roycederm.com/products/seborrheic-dermatitis-psoriasis-cream#product",
+    "name": "Roycederm Seborrheic Dermatitis & Psoriasis Cream",
+    "description": "Steroid-free OTC topical cream with salicylic acid plus 8 herbal extracts. Relieves the flaking, itching, and redness of seborrheic dermatitis, scalp psoriasis, and stubborn dandruff. Suitable for daily, long-term management.",
+    "image": "VERIFY-https://roycederm.com/cdn/shop/files/seb-derm-cream.jpg",
+    "brand": {
+      "@type": "Brand",
+      "name": "Roycederm"
+    },
+    "sku": "VERIFY-SKU",
+    "category": "Skin Care > Treatment Creams",
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Active ingredient (FDA OTC monograph)",
+        "value": "Salicylic acid VERIFY-%"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Supporting botanicals",
+        "value": "Artemisia, Sophora flavescens, Cnidium monnieri, Kochia scoparia, Dictamni cortex, Smilax glabra, Solidago decurrens, Phellodendron amurense"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Formula type",
+        "value": "Steroid-free"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Application areas",
+        "value": "Scalp, hairline, face (avoid eye area), body"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Usage",
+        "value": "Thin layer VERIFY-1-2x daily; maintain 2-3x weekly after clearing"
+      }
+    ],
+    "offers": {
+      "@type": "Offer",
+      "url": "https://roycederm.com/products/seborrheic-dermatitis-psoriasis-cream",
+      "priceCurrency": "USD",
+      "price": "VERIFY-price",
+      "availability": "https://schema.org/InStock",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": "VERIFY-30",
+        "returnFees": "https://schema.org/FreeReturn",
+        "applicableCountry": "US"
+      }
+    },
+    "aggregateRating": {
+      "_comment": "仅在有真实评论数据时保留此块,否则整块删除",
+      "@type": "AggregateRating",
+      "ratingValue": "VERIFY-4.x",
+      "reviewCount": "VERIFY-count"
+    }
+  },
+
+  "faq_page_schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://roycederm.com/products/seborrheic-dermatitis-psoriasis-cream#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the best OTC cream for seborrheic dermatitis on the face?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For facial use, choose a steroid-free formula, since steroids thin facial skin with prolonged use. Roycederm combines FDA-monograph salicylic acid with 8 calming botanicals for daily use."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Roycederm seborrheic dermatitis cream a steroid?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It contains no corticosteroids. The FDA-listed active ingredient is salicylic acid; herbal extracts provide additional soothing. It is designed for continuous, long-term management."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does Roycederm cream take to work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most users feel less itching within 3-7 days; flaking visibly improves over 2-4 weeks of consistent use. (VERIFY timelines against review data)"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "My ketoconazole shampoo stopped working — will this cream help?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It takes a different route: salicylic acid removes the scale that antifungal shampoos leave behind, and the cream works between washes. Many users combine both."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use this cream for scalp psoriasis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Salicylic acid is a standard OTC keratolytic for psoriasis scale. For thick plaques, pair the cream with the matching Roycederm shampoo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I have both rosacea and seborrheic dermatitis at the same time?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, they commonly co-occur on the face. Use this cream on flaky seb derm zones and a dedicated rosacea treatment cream on flushed areas; introduce one product at a time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is salicylic acid cream safe during pregnancy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Topical salicylic acid on small areas is generally considered low-risk, but consult your OB/GYN or dermatologist before use during pregnancy or nursing."
+        }
+      }
+    ]
+  },
+
+  "breadcrumb_schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://roycederm.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Treatment Cream", "item": "https://roycederm.com/collections/treatment-cream" },
+      { "@type": "ListItem", "position": 3, "name": "Seborrheic Dermatitis & Psoriasis Cream" }
+    ]
+  },
+
+  "homepage_organization_schema": {
+    "_comment": "放 theme.liquid <head>,限定首页输出。sameAs 关联 Amazon/Walmart 店铺是跨渠道实体统一的关键",
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://roycederm.com/#organization",
+    "name": "Roycederm",
+    "url": "https://roycederm.com/",
+    "logo": "VERIFY-https://roycederm.com/cdn/shop/files/logo.png",
+    "description": "Roycederm develops dermatologist-formulated, steroid-free OTC treatments for seborrheic dermatitis, psoriasis, eczema, rosacea, and fungal skin conditions, combining FDA-monograph actives with herbal extracts.",
+    "sameAs": [
+      "VERIFY-https://www.amazon.com/stores/Roycederm/(店铺链接)",
+      "https://www.walmart.com/browse/roycederm/YnJhbmQ6Um95Y2VEZXJt",
+      "VERIFY-社媒链接"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "email": "VERIFY-support@roycederm.com"
+    }
+  }
+}

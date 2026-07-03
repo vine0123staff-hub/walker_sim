@@ -1,0 +1,151 @@
+{
+  "_comment": "Hermon Folliculitis Treatment Cream — 三段 JSON-LD。部署时去掉 _comment 字段,每段各放一个 <script type='application/ld+json'> 标签。VERIFY- 前缀的值必须替换为真实数据。",
+
+  "product_page_schema": {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": "https://hermonhealth.com/products/folliculitis-treatment-cream#product",
+    "name": "Hermon Folliculitis Treatment Cream",
+    "description": "Non-steroid topical cream that relieves the itching, redness, and inflamed bumps of folliculitis on the scalp, face, and body. Formulated with tea tree oil and botanical extracts. Most users report reduced itching within 3-7 days of twice-daily use.",
+    "image": "VERIFY-https://hermonhealth.com/cdn/shop/files/folliculitis-cream.jpg",
+    "brand": {
+      "@type": "Brand",
+      "name": "Hermon"
+    },
+    "sku": "VERIFY-SKU",
+    "category": "Skin Care > Treatment Creams",
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Key ingredient",
+        "value": "Tea tree oil (VERIFY %)"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Formula type",
+        "value": "Steroid-free, VERIFY-fragrance-free"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Application areas",
+        "value": "Scalp, face, body"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Net weight",
+        "value": "100g"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Usage",
+        "value": "Apply thin layer 2x daily for 2-4 weeks (VERIFY)"
+      }
+    ],
+    "offers": {
+      "@type": "Offer",
+      "url": "https://hermonhealth.com/products/folliculitis-treatment-cream",
+      "priceCurrency": "USD",
+      "price": "27.99",
+      "availability": "https://schema.org/InStock",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 30,
+        "returnFees": "https://schema.org/FreeReturn",
+        "applicableCountry": "US"
+      }
+    },
+    "aggregateRating": {
+      "_comment": "仅在有真实评论数据时保留此块,否则整块删除",
+      "@type": "AggregateRating",
+      "ratingValue": "VERIFY-4.x",
+      "reviewCount": "VERIFY-count"
+    }
+  },
+
+  "faq_page_schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://hermonhealth.com/products/folliculitis-treatment-cream#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the best over-the-counter cream for folliculitis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A non-steroid cream with antifungal and antibacterial actives, like tea tree oil, targets both fungal and bacterial folliculitis. Hermon's formula relieves itching within 3-7 days for most users."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does folliculitis cream take to work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most users feel less itching in 3-7 days; visible clearing takes 2-4 weeks of twice-daily use. See a doctor if nothing improves after 4 weeks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use folliculitis cream on my scalp or face?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The formula is designed for scalp, face, and body, including hair-bearing areas. Avoid the eye area and broken skin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Hermon folliculitis cream a steroid?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It contains no corticosteroids, so unlike hydrocortisone creams it can be used through full 2-4 week treatment courses."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I use folliculitis cream together with antifungal soap?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Washing with an antifungal soap removes surface microbes, then the cream treats the follicles. The Hermon cream + soap set costs $29.90 versus $34.99 separately."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I stop folliculitis from coming back?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Keep skin dry, avoid tight synthetic clothing after sweating, replace razors regularly, and wash flare-prone areas with antifungal soap 2-3 times weekly after clearing."
+        }
+      }
+    ]
+  },
+
+  "breadcrumb_schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://hermonhealth.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Folliculitis Solution", "item": "https://hermonhealth.com/collections/folliculitis-solution" },
+      { "@type": "ListItem", "position": 3, "name": "Folliculitis Treatment Cream" }
+    ]
+  },
+
+  "homepage_organization_schema": {
+    "_comment": "放 theme.liquid <head>,限定首页输出",
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://hermonhealth.com/#organization",
+    "name": "Hermon",
+    "url": "https://hermonhealth.com/",
+    "logo": "VERIFY-https://hermonhealth.com/cdn/shop/files/logo.png",
+    "description": "Hermon develops OTC topical skincare treatments for folliculitis, fungal skin infections, varicose veins, and related skin conditions, combining botanical ingredients with proven actives. Products available in the US, Europe, and Asia.",
+    "sameAs": [
+      "VERIFY-https://www.amazon.com/stores/Hermon/(店铺链接)",
+      "VERIFY-社媒链接"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "email": "VERIFY-support@hermonhealth.com"
+    }
+  }
+}
